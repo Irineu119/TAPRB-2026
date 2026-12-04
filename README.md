@@ -2,3 +2,6 @@
 
 # Arquitetura
 ![Arquitetura](arquitetura.png)
+
+# Relatório
+![Relatorio](relatorio.png)
